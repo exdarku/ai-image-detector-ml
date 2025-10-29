@@ -1,0 +1,5 @@
+client/node_modules/
+server/model/
+server/model/config.json
+server/model/model.safetensors
+server/model/prepocessor_config.json
